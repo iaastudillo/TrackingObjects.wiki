@@ -20,7 +20,7 @@
 * OpenCV versión 2.4.10+
 * Python 2.7.9 (o cualquier versión posterior de Python 2.x) 
 
-## Documento
+## Artículo 
 
 * [Algoritmo de Seguimiento de Objetos](https://www.dropbox.com/s/oltc181a08kxi3o/revista-vision.pdf?dl=0)
 
